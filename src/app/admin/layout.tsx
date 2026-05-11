@@ -45,7 +45,7 @@ export default function AdminLayout({
       {/* Desktop Sidebar */}
       <aside
         className={`hidden lg:flex flex-col fixed top-0 left-0 h-screen bg-bg-secondary border-r border-white/5 transition-all duration-300 z-30 ${
-          collapsed ? "w-[72px]" : "w-[260px]"
+          collapsed ? "w-20" : "w-64"
         }`}
       >
         {/* Logo */}
@@ -153,7 +153,7 @@ export default function AdminLayout({
               animate={{ x: 0 }}
               exit={{ x: -280 }}
               transition={{ type: "spring", damping: 25 }}
-              className="fixed top-0 left-0 h-screen w-[260px] bg-bg-secondary border-r border-white/5 z-50 lg:hidden flex flex-col"
+              className="fixed top-0 left-0 h-screen w-64 bg-bg-secondary border-r border-white/5 z-50 lg:hidden flex flex-col"
             >
               <div className="h-14 flex items-center justify-between px-4 border-b border-white/5">
                 <span className="font-display text-lg font-bold tracking-wider text-text-primary">
@@ -191,7 +191,7 @@ export default function AdminLayout({
       {/* Main Content */}
       <main
         className={`flex-1 transition-all duration-300 ${
-          collapsed ? "lg:ml-[72px]" : "lg:ml-[260px]"
+          collapsed ? "lg:ml-20" : "lg:ml-64"
         } pt-14 lg:pt-0`}
       >
         <div className="p-4 sm:p-6 lg:p-8 max-w-[1600px]">{children}</div>
