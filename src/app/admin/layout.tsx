@@ -41,7 +41,7 @@ export default function AdminLayout({
   const [mobileOpen, setMobileOpen] = useState(false);
 
   return (
-    <div className="min-h-screen bg-bg-primary flex">
+    <div className="min-h-screen bg-bg-primary">
       {/* Desktop Sidebar */}
       <aside
         className={`hidden lg:flex flex-col fixed top-0 left-0 h-screen bg-bg-secondary border-r border-white/5 transition-all duration-300 z-30 ${
@@ -190,11 +190,11 @@ export default function AdminLayout({
 
       {/* Main Content */}
       <main
-        className={`flex-1 transition-all duration-300 ${
-          collapsed ? "lg:ml-20" : "lg:ml-64"
+        className={`min-h-screen transition-all duration-300 ${
+          collapsed ? "lg:pl-20" : "lg:pl-64"
         } pt-14 lg:pt-0`}
       >
-        <div className="p-4 sm:p-6 lg:p-8 max-w-[1600px]">{children}</div>
+        <div className="p-4 sm:p-6 lg:p-8 max-w-screen-2xl mx-auto w-full">{children}</div>
       </main>
     </div>
   );

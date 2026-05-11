@@ -180,9 +180,9 @@ export default function MembersPage() {
       </div>
 
       {/* Table */}
-      <div className="rounded-2xl bg-bg-card border border-white/5 overflow-hidden">
+      <div className="rounded-2xl bg-bg-card border border-white/5 overflow-hidden min-w-0">
         <div className="overflow-x-auto">
-          <table className="w-full">
+          <table className="w-full table-auto">
             <thead>
               <tr className="border-b border-white/5">
                 <th className="text-left text-xs font-semibold text-text-muted uppercase tracking-wider px-5 py-3">Member</th>

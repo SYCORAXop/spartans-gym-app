@@ -191,7 +191,7 @@ export default function DashboardOverview() {
             Revenue Trend
           </h3>
           <p className="text-text-muted text-sm mb-6">Monthly revenue over 6 months</p>
-          <div className="h-[250px]">
+          <div className="h-64">
             <ResponsiveContainer width="100%" height="100%">
               <AreaChart data={revenueData}>
                 <defs>
@@ -235,7 +235,7 @@ export default function DashboardOverview() {
             Weekly Attendance
           </h3>
           <p className="text-text-muted text-sm mb-6">Average daily check-ins this week</p>
-          <div className="h-[250px]">
+          <div className="h-64">
             <ResponsiveContainer width="100%" height="100%">
               <BarChart data={attendanceData}>
                 <CartesianGrid strokeDasharray="3 3" stroke="rgba(255,255,255,0.05)" />
